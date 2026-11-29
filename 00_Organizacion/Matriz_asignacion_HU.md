@@ -51,12 +51,12 @@ Acordado por el Grupo 3 para que cada HU tenga un prefijo **único** en casos (`
 
 ## Revisión (el Grupo 3 revisa al Grupo 4)
 
-> La revisión cubre **todas** las HU del Grupo 4. Repartir entre los integrantes; nadie revisa una HU que haya diseñado.
+> La revisión cubre **todas** las HU del Grupo 4. Nadie revisa una HU que haya diseñado (el Grupo 3 no diseña HU del Grupo 4, así que no hay cruce). Se reparte para que **todos** tengan al menos una revisión, que la guía pide mostrar en la entrega individual. Son 5 HU para 4 personas, así que una persona revisa dos: Ismael, que diseña una sola HU. *(Reparto propuesto; el equipo puede ajustarlo.)*
 
 | HU del Grupo 4 | Nombre | Revisor del Grupo 3 |
 |---|---|---|
-| HU-014 | Consultar el inventario | _por asignar_ |
-| HU-015 | Registrar dispositivos | _por asignar_ |
-| HU-016 | Editar dispositivos | _por asignar_ |
-| HU-017 | Eliminar dispositivos sin historial | _por asignar_ |
-| HU-023 | Consultar el historial de un dispositivo | _por asignar_ |
+| HU-014 | Consultar el inventario | Mariana Uribe Muñoz |
+| HU-015 | Registrar dispositivos | Davier Andrés Quinto Bejarano |
+| HU-016 | Editar dispositivos | Diego Andrés Rojas Quintero |
+| HU-017 | Eliminar dispositivos sin historial | Ismael Mira Correa |
+| HU-023 | Consultar el historial de un dispositivo | Ismael Mira Correa |
