@@ -19,7 +19,7 @@
 | 2 | Paso | Abrir la pantalla **Usuarios**. | Se muestran los filtros de rol y estado, las opciones de orden y el botón de consulta. |
 | 3 | Paso | Seleccionar rol `usuario` y estado `activa`. | Los filtros muestran los valores seleccionados. |
 | 4 | Paso | Pulsar el botón de consulta. | Se muestra el estado de carga y luego el resultado. |
-| 5 | Verificación | Anotar los datos de cada fila (nombre, correo, rol, estado, fecha de alta). | Coinciden con U-01, U-02 y U-08 de 2.3. |
+| 5 | Verificación | Anotar los datos de cada fila (nombre, rol, estado, fecha de alta). | Coinciden con U-01, U-02 y U-08 de 2.3. |
 | 6 | Paso | Elegir orden por `nombre`, sentido `ascendente`. | El listado se reordena. |
 | 7 | Verificación | Leer el orden de las filas. | Andrea Bonilla → Bruno Cardona → Hernán Ibarra. |
 | 8 | Paso | Cambiar el sentido a `descendente`. | El listado se reordena. |

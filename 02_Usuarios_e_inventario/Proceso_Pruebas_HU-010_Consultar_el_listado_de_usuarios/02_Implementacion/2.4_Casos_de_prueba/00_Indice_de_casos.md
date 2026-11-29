@@ -4,7 +4,7 @@
 
 El **caso** define *qué* se comprueba; el **script** define *cómo*. Cada caso tiene un solo script con el mismo consecutivo. Los casos **no** llevan prefijo «CP»; los scripts sí llevan «SCR».
 
-La tabla está en **orden de ejecución**: primero los casos sin sesión, luego los que usan la sesión de U-04 y al final USR-CONS-014, que agota el límite de consultas del minuto.
+La tabla está en **orden de ejecución**: primero los casos sin sesión, luego los que usan la sesión de U-04, después USR-CONS-020 (que cierra la sesión) y al final USR-CONS-014, que agota el límite de consultas del minuto.
 
 | Orden | Caso | Nombre | Escenario | Criterio | Prioridad | Script |
 |---:|---|---|---|---|---|---|
@@ -26,6 +26,7 @@ La tabla está en **orden de ejecución**: primero los casos sin sesión, luego 
 | 16 | [USR-CONS-017](USR-CONS-017.md) | Identificar controles y avisos con lector de pantalla | Calidad (no funcional) | RNF-004 / CC-008 | Media | [SCR-USR-CONS-017](../2.5_Scripts_de_prueba/SCR-USR-CONS-017.md) |
 | 17 | [USR-CONS-018](USR-CONS-018.md) | Leer y operar el listado en computador y en teléfono móvil | Calidad (no funcional) | RNF-005 / CC-010 | Media | [SCR-USR-CONS-018](../2.5_Scripts_de_prueba/SCR-USR-CONS-018.md) |
 | 18 | [USR-CONS-019](USR-CONS-019.md) | Mostrar la fecha de alta en español y en hora local | Calidad (no funcional) | RNF-007 / CC-013 | Media | [SCR-USR-CONS-019](../2.5_Scripts_de_prueba/SCR-USR-CONS-019.md) |
-| 19 | [USR-CONS-014](USR-CONS-014.md) | Rechazar la consulta número 31 dentro del mismo minuto | Excepción (error path) | CA-HU-010-07 | Alta | [SCR-USR-CONS-014](../2.5_Scripts_de_prueba/SCR-USR-CONS-014.md) |
+| 19 | [USR-CONS-020](USR-CONS-020.md) | Solicitar inicio de sesión cuando la sesión deja de estar vigente | Excepción (error path) | CA-HU-010-04 | Alta | [SCR-USR-CONS-020](../2.5_Scripts_de_prueba/SCR-USR-CONS-020.md) |
+| 20 | [USR-CONS-014](USR-CONS-014.md) | Rechazar la consulta número 31 dentro del mismo minuto | Excepción (error path) | CA-HU-010-07 | Alta | [SCR-USR-CONS-014](../2.5_Scripts_de_prueba/SCR-USR-CONS-014.md) |
 
-Total: **19 casos** y **19 scripts** · 1 básico · 9 alternos · 4 de excepción · 5 de calidad.
+Total: **20 casos** y **20 scripts** · 1 básico · 9 alternos · 5 de excepción · 5 de calidad.

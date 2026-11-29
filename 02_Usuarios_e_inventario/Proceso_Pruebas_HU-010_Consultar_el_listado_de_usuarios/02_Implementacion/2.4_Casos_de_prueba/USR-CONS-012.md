@@ -9,7 +9,7 @@
 | Identificador | USR-CONS-012 |
 | Nombre | Recuperar los filtros al abrir el enlace filtrado en otra pestaña |
 | Descripción | Verificar que al abrir la dirección filtrada en otra pestaña se recuperan los mismos filtros y resultados. |
-| Número de orden de ejecución | 12 de 19 (ver [3.1 Preparación de la ejecución](../../03_Ejecucion/3.1_Preparacion_de_la_ejecucion.md)) |
+| Número de orden de ejecución | 12 de 20 (ver el orden en el [índice de casos](00_Indice_de_casos.md)) |
 | Requerimiento asociado | RF-010 · HU-010 · Criterio: **CA-HU-010-06** |
 | Escenario | ESC-USR-CONS-012 · Apertura del enlace filtrado en otra pestaña · Alterno |
 | Tipo de prueba y técnica | Funcional · Caja negra · Transición de estados |

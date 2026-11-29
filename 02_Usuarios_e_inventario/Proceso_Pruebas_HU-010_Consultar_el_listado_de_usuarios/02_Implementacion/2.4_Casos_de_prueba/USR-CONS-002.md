@@ -9,7 +9,7 @@
 | Identificador | USR-CONS-002 |
 | Nombre | Mantener los resultados al cambiar un filtro sin pulsar el botón de consulta |
 | Descripción | Verificar que cambiar un filtro sin aplicar la consulta no genera una nueva solicitud ni cambia los resultados. |
-| Número de orden de ejecución | 4 de 19 (ver [3.1 Preparación de la ejecución](../../03_Ejecucion/3.1_Preparacion_de_la_ejecucion.md)) |
+| Número de orden de ejecución | 4 de 20 (ver el orden en el [índice de casos](00_Indice_de_casos.md)) |
 | Requerimiento asociado | RF-010 · HU-010 · Criterio: **CA-HU-010-01** |
 | Escenario | ESC-USR-CONS-002 · Cambio de filtro sin pulsar el botón · Alterno |
 | Tipo de prueba y técnica | Funcional · Caja negra · Transición de estados |

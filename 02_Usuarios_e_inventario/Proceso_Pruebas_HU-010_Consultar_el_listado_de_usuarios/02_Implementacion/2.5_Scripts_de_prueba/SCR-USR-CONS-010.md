@@ -17,13 +17,16 @@
 |---:|---|---|---|
 | 1 | Paso | Iniciar sesión con `daniel.estrada@devsys.test` y la contraseña de prueba `Consulta2026`. | La sesión queda iniciada como Daniel Estrada (soporte). |
 | 2 | Paso | Abrir la pantalla **Usuarios**. | Se muestran los filtros de rol y estado, las opciones de orden y el botón de consulta. |
-| 3 | Paso | Abrir las herramientas de desarrollador (F12), pestaña **Red**, y activar el bloqueo de la solicitud de consulta de usuarios (*Network request blocking*). | El bloqueo queda activo. |
+| 3 | Paso | Abrir las herramientas de desarrollador (F12) en la pestaña **Red**. | La pestaña Red está activa. |
 | 4 | Paso | Seleccionar rol `usuario` y estado `activa`. | Los filtros muestran los valores seleccionados. |
 | 5 | Paso | Pulsar el botón de consulta. | Se muestra el estado de carga y luego el resultado. |
-| 6 | Verificación | Revisar la pestaña Red. | La solicitud de consulta aparece como bloqueada. |
-| 7 | Verificación | Revisar el mensaje en pantalla. | Se muestra un aviso de error de consulta. |
-| 8 | Verificación | Buscar el aviso de listado vacío. | No aparece; tampoco una tabla sin filas presentada como resultado correcto. |
-| 9 | Paso | Desactivar el bloqueo de solicitudes. | El navegador vuelve a su estado normal. |
+| 6 | Verificación | Buscar en la pestaña Red la solicitud de consulta de usuarios que acaba de aparecer. | Se identifica la solicitud y el listado muestra Andrea, Bruno y Hernán. |
+| 7 | Paso | Clic derecho sobre esa solicitud → **Block request URL**. | La dirección queda bloqueada. |
+| 8 | Paso | Pulsar de nuevo el botón de consulta. | Se muestra el estado de carga y luego un aviso. |
+| 9 | Verificación | Revisar la pestaña Red. | La solicitud de consulta aparece como bloqueada. |
+| 10 | Verificación | Revisar el mensaje en pantalla. | Se muestra un aviso de error de consulta. |
+| 11 | Verificación | Buscar el aviso de listado vacío. | No aparece; tampoco una tabla sin filas presentada como resultado correcto. |
+| 12 | Paso | Desactivar el bloqueo de solicitudes. | El navegador vuelve a su estado normal. |
 
 **Estado final esperado:** Sin cambios en los datos; se quita el bloqueo al terminar.
 

@@ -18,13 +18,14 @@
 | 1 | Paso | Esperar 61 s sin hacer consultas de usuarios. | El contador del minuto queda libre. |
 | 2 | Verificación | Con la sesión de U-04, consultar cada combinación de rol y estado y contar las cuentas. | Hay 8 cuentas con los mismos datos de [2.3](../2.3_Datos_de_prueba.md). |
 | 3 | Paso | Esperar otros 61 s. | El contador del minuto queda libre. |
-| 4 | Paso | En Postman, con la sesión de U-04, preparar la solicitud de consulta de usuarios con filtros `usuario` + `activa` y configurar el **Runner** con 31 iteraciones seguidas. | Runner listo. |
-| 5 | Paso | Ejecutar el Runner y anotar la hora de inicio. | Se envían las 31 solicitudes dentro del mismo minuto. |
-| 6 | Verificación | Revisar las respuestas 1 a 30. | Ninguna se rechaza por exceso de frecuencia; todas devuelven el listado. |
-| 7 | Verificación | Revisar la respuesta 31. | Se rechaza por exceso de solicitudes; se anotan el código y el mensaje tal como aparecen. |
-| 8 | Verificación | Revisar el cuerpo de la respuesta 31. | No trae resultados nuevos del listado. |
-| 9 | Paso | Esperar 61 s y repetir la verificación del paso 2. | — |
-| 10 | Verificación | Comparar con el paso 2. | Siguen las 8 cuentas sin cambios. |
+| 4 | Paso | En Postman, preparar la solicitud de consulta de usuarios con filtros `usuario` + `activa`; para la sesión de U-04, copiar de la pestaña **Red** la credencial de sesión que el navegador envía en la solicitud de consulta de usuarios y añadirla en Postman (no se especifica su nombre: la ficha no lo dice). Configurar el **Runner** con 31 iteraciones seguidas. | Runner listo. |
+| 5 | Paso | Iniciar el Runner entre los segundos :00 y :05 de un minuto del reloj y anotar la hora de la primera y de la última respuesta. | Se envían las 31 solicitudes. |
+| 6 | Verificación | Comparar la hora de la primera y la última respuesta. | Las 31 quedaron dentro del mismo minuto; si no, esperar 61 s y repetir desde el paso 4. |
+| 7 | Verificación | Revisar las respuestas 1 a 30. | Ninguna se rechaza por exceso de frecuencia; todas devuelven el listado. |
+| 8 | Verificación | Revisar la respuesta 31. | Se rechaza por exceso de solicitudes; se anotan el código y el mensaje tal como aparecen. |
+| 9 | Verificación | Revisar el cuerpo de la respuesta 31. | No trae resultados nuevos del listado. |
+| 10 | Paso | Esperar 61 s y repetir la verificación del paso 2. | — |
+| 11 | Verificación | Comparar con el paso 2. | Siguen las 8 cuentas sin cambios. |
 
 **Estado final esperado:** Las 8 cuentas siguen igual. Antes de otro caso se espera 61 s.
 

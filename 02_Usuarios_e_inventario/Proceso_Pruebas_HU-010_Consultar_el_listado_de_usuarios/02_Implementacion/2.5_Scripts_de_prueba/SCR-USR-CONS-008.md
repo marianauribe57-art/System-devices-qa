@@ -16,12 +16,14 @@
 | N.º | Tipo | Paso o punto de verificación | Resultado esperado |
 |---:|---|---|---|
 | 1 | Verificación | Con la sesión de U-04, consultar cada combinación de rol y estado y contar las cuentas. | Hay 8 cuentas con los mismos datos de [2.3](../2.3_Datos_de_prueba.md). |
-| 2 | Paso | Cerrar la sesión. En Postman, crear una solicitud a la dirección del servicio de consulta de usuarios registrada en 2.6, con filtros rol `usuario` y estado `activa` y **sin** credenciales de sesión. | La solicitud queda lista. |
-| 3 | Paso | Enviar la solicitud. | El servicio responde. |
-| 4 | Verificación | Revisar el cuerpo de la respuesta. | No contiene datos de ninguna cuenta. |
-| 5 | Verificación | Revisar el código y el mensaje de la respuesta. | Indican rechazo; se anotan tal como aparecen (la ficha no los especifica). |
-| 6 | Paso | Iniciar sesión con U-04 y repetir la verificación del paso 1. | — |
-| 7 | Verificación | Comparar con el paso 1. | Siguen las 8 cuentas sin cambios. |
+| 2 | Paso | Con la sesión de U-04 en el navegador, copiar de la pestaña **Red** la credencial de sesión que el navegador envía en la solicitud de consulta de usuarios y añadirla en Postman (no se especifica su nombre: la ficha no lo dice). Enviar desde Postman la consulta con rol `administrador` y estado `inactiva`. | El servicio responde con un listado vacío. |
+| 3 | Verificación | Anotar el código y el cuerpo de esa respuesta vacía. | Queda registrada como **referencia de listado vacío**. |
+| 4 | Paso | Cerrar la sesión. En Postman, crear una solicitud a la dirección del servicio de consulta de usuarios registrada en 2.6, con filtros rol `usuario` y estado `activa` y **sin** credenciales de sesión. | La solicitud queda lista. |
+| 5 | Paso | Enviar la solicitud. | El servicio responde. |
+| 6 | Verificación | Revisar el cuerpo de la respuesta. | No contiene datos de ninguna cuenta. |
+| 7 | Verificación | Comparar el código y el mensaje con la referencia del paso 3. | La respuesta sin sesión es distinta de la respuesta vacía anotada y su mensaje se refiere a la sesión o al acceso; se anotan tal como aparecen (la ficha no los especifica). |
+| 8 | Paso | Iniciar sesión con U-04 y repetir la verificación del paso 1. | — |
+| 9 | Verificación | Comparar con el paso 1. | Siguen las 8 cuentas sin cambios. |
 
 **Estado final esperado:** Las 8 cuentas siguen igual (verificado con una consulta autenticada antes y después).
 

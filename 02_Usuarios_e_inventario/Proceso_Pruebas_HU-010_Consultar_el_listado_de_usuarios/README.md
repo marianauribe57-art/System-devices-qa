@@ -30,8 +30,8 @@ Proceso_Pruebas_HU-010_Consultar_el_listado_de_usuarios/
 │   ├── 2.1_Plan_de_pruebas.md
 │   ├── 2.2_Matriz_de_trazabilidad.md
 │   ├── 2.3_Datos_de_prueba.md  (+ .csv)
-│   ├── 2.4_Casos_de_prueba/      00_Indice_de_casos.md · USR-CONS-001 … 019
-│   ├── 2.5_Scripts_de_prueba/    SCR-USR-CONS-001 … 019
+│   ├── 2.4_Casos_de_prueba/      00_Indice_de_casos.md · USR-CONS-001 … 020
+│   ├── 2.5_Scripts_de_prueba/    SCR-USR-CONS-001 … 020
 │   ├── 2.6_Ambiente_de_pruebas.md
 │   └── 2.7_Revision_por_pares.md
 ├── 03_Ejecucion/

@@ -9,7 +9,7 @@
 | Identificador | USR-CONS-016 |
 | Nombre | Operar filtros, orden y botón de consulta solo con teclado |
 | Descripción | Verificar que todos los controles del listado se alcanzan y se operan sin ratón. |
-| Número de orden de ejecución | 15 de 19 (ver [3.1 Preparación de la ejecución](../../03_Ejecucion/3.1_Preparacion_de_la_ejecucion.md)) |
+| Número de orden de ejecución | 15 de 20 (ver el orden en el [índice de casos](00_Indice_de_casos.md)) |
 | Requerimiento asociado | RF-010 · HU-010 · Condición de calidad: **RNF-004 / CC-007** |
 | Escenario | ESC-USR-CONS-016 · Operación con teclado · Calidad (no funcional) |
 | Tipo de prueba y técnica | No funcional (accesibilidad) · Caja negra · Recorrido con teclado |

@@ -9,8 +9,8 @@
 | Identificador | USR-CONS-001 |
 | Nombre | Consultar usuarios filtrando por rol usuario y estado activa |
 | Descripción | Verificar que, al seleccionar un rol y un estado y pulsar el botón de consulta, solo se muestran las cuentas que cumplen ambas condiciones. |
-| Número de orden de ejecución | 3 de 19 (ver [3.1 Preparación de la ejecución](../../03_Ejecucion/3.1_Preparacion_de_la_ejecucion.md)) |
-| Requerimiento asociado | RF-010 · HU-010 · Criterio: **CA-HU-010-01** · RNF-002 |
+| Número de orden de ejecución | 3 de 20 (ver el orden en el [índice de casos](00_Indice_de_casos.md)) |
+| Requerimiento asociado | RF-010 · HU-010 · Criterio: **CA-HU-010-01** |
 | Escenario | ESC-USR-CONS-001 · Consulta con rol y estado aplicados con el botón · Básico (happy path) |
 | Tipo de prueba y técnica | Funcional · Caja negra · Partición de equivalencia |
 | Prioridad | Alta |

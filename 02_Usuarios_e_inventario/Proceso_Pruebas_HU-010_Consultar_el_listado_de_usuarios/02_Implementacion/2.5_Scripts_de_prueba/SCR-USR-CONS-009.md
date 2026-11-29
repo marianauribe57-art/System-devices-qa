@@ -20,7 +20,7 @@
 | 3 | Paso | Seleccionar rol `administrador` y estado `inactiva`. | Los filtros muestran los valores seleccionados. |
 | 4 | Paso | Pulsar el botón de consulta. | Se muestra el estado de carga y luego el resultado. |
 | 5 | Verificación | Revisar el resultado. | Se muestra un aviso de listado vacío. |
-| 6 | Verificación | Buscar avisos de error u opción de reintentar. | No aparecen. |
+| 6 | Verificación | Buscar un aviso de error. | No aparece. |
 
 **Estado final esperado:** Sin cambios en los datos.
 

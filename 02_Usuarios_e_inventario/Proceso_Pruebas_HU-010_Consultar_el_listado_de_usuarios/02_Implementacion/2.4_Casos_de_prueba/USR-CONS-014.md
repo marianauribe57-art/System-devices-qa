@@ -9,7 +9,7 @@
 | Identificador | USR-CONS-014 |
 | Nombre | Rechazar la consulta número 31 dentro del mismo minuto |
 | Descripción | Verificar que se aceptan hasta 30 consultas de usuarios por minuto y que la adicional se rechaza, se informa y no modifica registros. |
-| Número de orden de ejecución | 19 de 19 (ver [3.1 Preparación de la ejecución](../../03_Ejecucion/3.1_Preparacion_de_la_ejecucion.md)) |
+| Número de orden de ejecución | 20 de 20 (ver el orden en el [índice de casos](00_Indice_de_casos.md)) |
 | Requerimiento asociado | RF-010 · HU-010 · Criterio: **CA-HU-010-07** · RNF-006 / CC-011–012 |
 | Escenario | ESC-USR-CONS-014 · Exceso de consultas en el mismo minuto · Excepción (error path) |
 | Tipo de prueba y técnica | Funcional y no funcional · Caja negra · Valores límite (30 / 31) |

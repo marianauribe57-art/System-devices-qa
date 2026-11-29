@@ -9,7 +9,7 @@
 | Identificador | USR-CONS-018 |
 | Nombre | Leer y operar el listado en computador y en teléfono móvil |
 | Descripción | Verificar que el listado y sus controles se leen y se usan en ambos tamaños de pantalla. |
-| Número de orden de ejecución | 17 de 19 (ver [3.1 Preparación de la ejecución](../../03_Ejecucion/3.1_Preparacion_de_la_ejecucion.md)) |
+| Número de orden de ejecución | 17 de 20 (ver el orden en el [índice de casos](00_Indice_de_casos.md)) |
 | Requerimiento asociado | RF-010 · HU-010 · Condición de calidad: **RNF-005 / CC-010** |
 | Escenario | ESC-USR-CONS-018 · Adaptación a computador y móvil · Calidad (no funcional) |
 | Tipo de prueba y técnica | No funcional (usabilidad) · Caja negra · Recorrido en dos tamaños |

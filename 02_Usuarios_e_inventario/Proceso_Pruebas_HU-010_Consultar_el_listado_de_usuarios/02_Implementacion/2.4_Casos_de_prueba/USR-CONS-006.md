@@ -9,7 +9,7 @@
 | Identificador | USR-CONS-006 |
 | Nombre | Excluir la cuenta actual cuando no cumple los filtros |
 | Descripción | Verificar que la cuenta de la sesión no se agrega al resultado solo para destacarla cuando no cumple los filtros. |
-| Número de orden de ejecución | 8 de 19 (ver [3.1 Preparación de la ejecución](../../03_Ejecucion/3.1_Preparacion_de_la_ejecucion.md)) |
+| Número de orden de ejecución | 8 de 20 (ver el orden en el [índice de casos](00_Indice_de_casos.md)) |
 | Requerimiento asociado | RF-010 · HU-010 · Criterio: **CA-HU-010-03** |
 | Escenario | ESC-USR-CONS-006 · Cuenta actual fuera de los filtros · Alterno |
 | Tipo de prueba y técnica | Funcional · Caja negra · Tabla de decisión (R2) |

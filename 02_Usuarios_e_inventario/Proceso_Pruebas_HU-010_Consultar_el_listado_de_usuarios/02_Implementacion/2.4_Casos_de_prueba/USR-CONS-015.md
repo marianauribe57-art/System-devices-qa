@@ -9,7 +9,7 @@
 | Identificador | USR-CONS-015 |
 | Nombre | Verificar que el listado no muestra contraseñas legibles |
 | Descripción | Verificar que ni la pantalla ni la respuesta del servicio de consulta contienen contraseñas en texto legible. |
-| Número de orden de ejecución | 14 de 19 (ver [3.1 Preparación de la ejecución](../../03_Ejecucion/3.1_Preparacion_de_la_ejecucion.md)) |
+| Número de orden de ejecución | 14 de 20 (ver el orden en el [índice de casos](00_Indice_de_casos.md)) |
 | Requerimiento asociado | RF-010 · HU-010 · Condición de calidad: **RNF-001 / CC-001** |
 | Escenario | ESC-USR-CONS-015 · Confidencialidad de contraseñas en el listado · Calidad (no funcional) |
 | Tipo de prueba y técnica | No funcional (seguridad) · Caja negra · Inspección de respuesta |

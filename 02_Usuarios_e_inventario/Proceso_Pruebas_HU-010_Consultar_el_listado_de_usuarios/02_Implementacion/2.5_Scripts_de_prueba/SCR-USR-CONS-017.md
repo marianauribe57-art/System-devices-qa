@@ -7,7 +7,7 @@
 | Elemento | Contenido |
 |---|---|
 | Nombre | SCR-USR-CONS-017 |
-| Descripción | Pasos y puntos de verificación para comprobar: verificar que el lector de pantalla anuncia las etiquetas de los controles, la carga, la cuenta destacada y el listado vacío. |
+| Descripción | Pasos y puntos de verificación para comprobar: verificar que el lector de pantalla identifica los controles por su etiqueta y anuncia la carga y los avisos, como el listado vacío. |
 | Caso asociado | [USR-CONS-017](../2.4_Casos_de_prueba/USR-CONS-017.md) · RNF-004 / CC-008 |
 | Preparación (antes de empezar) | Confirmar las precondiciones del caso y que la base está en el punto de control de [2.3 Datos](../2.3_Datos_de_prueba.md). Datos: Consulta `soporte` + `activa` y luego `administrador` + `inactiva` (D-017). |
 
@@ -21,9 +21,8 @@
 | 4 | Paso | Seleccionar rol `soporte` y estado `activa`. | Los filtros muestran los valores seleccionados. |
 | 5 | Paso | Pulsar el botón de consulta. | Se muestra el estado de carga y luego el resultado. |
 | 6 | Verificación | Escuchar al enviar la consulta. | NVDA anuncia la carga y el resultado. |
-| 7 | Verificación | Recorrer las filas del listado. | NVDA indica que la fila de Daniel Estrada es la cuenta actual. |
-| 8 | Paso | Seleccionar rol `administrador` y estado `inactiva` y pulsar el botón de consulta. | Se envía la consulta. |
-| 9 | Verificación | Escuchar el resultado. | NVDA anuncia que el listado está vacío. |
+| 7 | Paso | Seleccionar rol `administrador` y estado `inactiva` y pulsar el botón de consulta. | Se envía la consulta. |
+| 8 | Verificación | Escuchar el resultado. | NVDA anuncia que el listado está vacío. |
 
 **Estado final esperado:** Sin cambios en los datos.
 

@@ -9,8 +9,8 @@
 | Identificador | USR-CONS-004 |
 | Nombre | Ordenar el listado por fecha de alta en sentido ascendente y descendente |
 | Descripción | Verificar que el listado se ordena por fecha de alta en ambos sentidos sin modificar los datos de las cuentas. |
-| Número de orden de ejecución | 6 de 19 (ver [3.1 Preparación de la ejecución](../../03_Ejecucion/3.1_Preparacion_de_la_ejecucion.md)) |
-| Requerimiento asociado | RF-010 · HU-010 · Criterio: **CA-HU-010-02** · RNF-007 |
+| Número de orden de ejecución | 6 de 20 (ver el orden en el [índice de casos](00_Indice_de_casos.md)) |
+| Requerimiento asociado | RF-010 · HU-010 · Criterio: **CA-HU-010-02** |
 | Escenario | ESC-USR-CONS-004 · Orden por fecha de alta, ascendente y descendente · Alterno |
 | Tipo de prueba y técnica | Funcional · Caja negra · Combinación campo × sentido |
 | Prioridad | Media |

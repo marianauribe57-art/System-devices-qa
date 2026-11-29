@@ -41,7 +41,7 @@ Cada código identifica un solo artefacto y permite seguir la cadena **historia 
 
 | Elemento | Valor |
 |---|---|
-| Módulo (`MOD`) | `USR` — Usuarios (HU-010 a HU-013, igual que en el ejemplo de HU-001) |
+| Módulo (`MOD`) | `USR` — Usuarios (HU-010 a HU-013), según el acuerdo del grupo en [Matriz_asignacion_HU.md](../../00_Organizacion/Matriz_asignacion_HU.md) |
 | Funcionalidad (`FUN`) | `CONS` — Consultar (el listado de usuarios) |
 | Prefijo resultante | `USR-CONS` |
 | ¿Se verificó que la combinación no existe? | ☑ Sí. Las otras HU del módulo usan otra funcionalidad (crear, actualizar, eliminar) |

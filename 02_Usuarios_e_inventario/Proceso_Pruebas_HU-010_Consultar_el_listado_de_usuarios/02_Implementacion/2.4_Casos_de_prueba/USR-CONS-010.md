@@ -9,7 +9,7 @@
 | Identificador | USR-CONS-010 |
 | Nombre | Informar error de consulta cuando el servicio falla |
 | Descripción | Verificar que un fallo del servicio se comunica como error y no se presenta como ausencia de usuarios. |
-| Número de orden de ejecución | 10 de 19 (ver [3.1 Preparación de la ejecución](../../03_Ejecucion/3.1_Preparacion_de_la_ejecucion.md)) |
+| Número de orden de ejecución | 10 de 20 (ver el orden en el [índice de casos](00_Indice_de_casos.md)) |
 | Requerimiento asociado | RF-010 · HU-010 · Criterio: **CA-HU-010-05** |
 | Escenario | ESC-USR-CONS-010 · Fallo del servicio durante la consulta · Excepción (error path) |
 | Tipo de prueba y técnica | Funcional · Caja negra · Transición de estados |

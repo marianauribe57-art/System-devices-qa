@@ -20,7 +20,7 @@
 | 3 | Paso | Abrir las herramientas de desarrollador (F12) en la pestaña **Red** y limpiar el registro. | La pestaña Red queda vacía. |
 | 4 | Paso | Seleccionar rol `usuario` y estado `activa`. | Los filtros muestran los valores seleccionados. |
 | 5 | Paso | Pulsar el botón de consulta. | Se muestra el estado de carga y luego el resultado. |
-| 6 | Verificación | Revisar el listado y la pestaña Red. | Se ven Andrea, Bruno y Hernán, y hay una solicitud de consulta de usuarios. |
+| 6 | Verificación | Revisar el listado y la pestaña Red. | Se ven Andrea, Bruno y Hernán, y hay una solicitud de consulta de usuarios: es la que apareció al pulsar el botón en el paso 5. |
 | 7 | Paso | Limpiar la pestaña Red y cambiar el estado a `inactiva` **sin** pulsar el botón de consulta. | El filtro de estado muestra `inactiva`. |
 | 8 | Verificación | Esperar 5 s y revisar la pestaña Red. | No aparece ninguna solicitud nueva de consulta de usuarios. |
 | 9 | Verificación | Revisar el listado. | Siguen Andrea Bonilla, Bruno Cardona y Hernán Ibarra; no aparece Camila Duarte. |

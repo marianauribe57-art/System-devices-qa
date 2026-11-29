@@ -9,7 +9,7 @@
 | Identificador | USR-CONS-005 |
 | Nombre | Destacar la cuenta actual cuando forma parte del resultado |
 | Descripción | Verificar que la cuenta de la sesión aparece destacada cuando cumple los filtros, y que las demás cuentas no lo están. |
-| Número de orden de ejecución | 7 de 19 (ver [3.1 Preparación de la ejecución](../../03_Ejecucion/3.1_Preparacion_de_la_ejecucion.md)) |
+| Número de orden de ejecución | 7 de 20 (ver el orden en el [índice de casos](00_Indice_de_casos.md)) |
 | Requerimiento asociado | RF-010 · HU-010 · Criterio: **CA-HU-010-03** |
 | Escenario | ESC-USR-CONS-005 · Cuenta actual incluida en el resultado · Alterno |
 | Tipo de prueba y técnica | Funcional · Caja negra · Tabla de decisión (R1) |
