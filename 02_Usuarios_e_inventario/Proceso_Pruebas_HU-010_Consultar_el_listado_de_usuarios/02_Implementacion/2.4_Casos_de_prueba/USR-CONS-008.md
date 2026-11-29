@@ -14,7 +14,7 @@
 | Escenario | ESC-USR-CONS-008 · Solicitud directa al servicio sin sesión · Excepción (error path) |
 | Tipo de prueba y técnica | No funcional (seguridad) · Caja negra · Partición de equivalencia (sesión) |
 | Prioridad | Alta |
-| Precondición | 1. Ambiente preparado y verificado (ver [2.6 Ambiente](../2.6_Ambiente_de_pruebas.md)); base restaurada al punto de control de [2.3 Datos](../2.3_Datos_de_prueba.md) con las 8 cuentas ficticias.<br>2. Navegador sin sesión iniciada en Device Systems (sesión cerrada o ventana privada nueva).<br>3. Se conoce la dirección del servicio de consulta de usuarios (registrada en [2.6](../2.6_Ambiente_de_pruebas.md)). |
+| Precondición | 1. Ambiente preparado y verificado (ver [2.6 Ambiente](../2.6_Ambiente_de_pruebas.md)); base restaurada al punto de control de [2.3 Datos](../2.3_Datos_de_prueba.md) con las 8 cuentas ficticias.<br>2. Postman disponible, sin credenciales de sesión de Device Systems para la solicitud del caso.<br>3. Se conoce la dirección del servicio de consulta de usuarios (registrada en [2.6](../2.6_Ambiente_de_pruebas.md)). |
 | Datos de entrada | Solicitud desde Postman al servicio de consulta de usuarios, **sin** credenciales de sesión, con rol `usuario` y estado `activa` (D-008). |
 | Resultado esperado | El servicio rechaza la solicitud y la respuesta no contiene datos de ninguna cuenta. Se registran el código y el mensaje tal como se observen (la ficha no los especifica). |
 | Postcondición | Las 8 cuentas siguen igual (verificado con una consulta autenticada antes y después). |

@@ -7,7 +7,7 @@
 | Responsable | Mariana Uribe Muñoz |
 | Rama | `qa/hu-010` |
 | Tamaño de la HU | 7 CA (CA-HU-010-01 a 07) · 6 RNF aplicables (001, 002, 004, 005, 006, 007) |
-| Escenarios previstos | 15 (aproximadamente 9 funcionales y 6 de calidad) |
+| Escenarios diseñados | 19 (1 básico · 9 alternos · 4 de excepción · 5 de calidad) · *la estimación inicial era 15; CA-06 pide 3 acciones y CA-04 pide pantalla y servicio* |
 | Fuente | Ficha HU-010, páginas 20–21 del PDF de fichas |
 
 ## Estimación por tarea
@@ -20,10 +20,10 @@
 | 4 | Redactar el plan de pruebas | 2.1 | 1,0 |
 | 5 | Construir la matriz de trazabilidad | 2.2 | 1,0 |
 | 6 | Preparar los datos ficticios (.md y .csv) | 2.3 | 1,0 |
-| 7 | Redactar los casos y su índice (15 casos) | 2.4 | 2,5 |
-| 8 | Redactar los scripts (15 scripts) | 2.5 | 2,5 |
+| 7 | Redactar los casos y su índice (19 casos) | 2.4 | 3,0 |
+| 8 | Redactar los scripts (19 scripts) | 2.5 | 3,5 |
 | 9 | Definir el ambiente de pruebas | 2.6 | 0,5 |
 | 10 | Abrir la PR y atender las observaciones del revisor | PR · 2.7 | 1,0 |
-| | **Total** | | **13,0** |
+| | **Total** | | **14,5** |
 
-> Estimación propia de la responsable. Se compara con su disponibilidad real en [Capacidad_QA.md](Capacidad_QA.md) durante el Sprint Planning.
+> Estimación propia de la responsable, ajustada el 28/11/2026 al número real de escenarios (inicial: 13,0 h). Se compara con su disponibilidad real en [Capacidad_QA.md](Capacidad_QA.md) durante el Sprint Planning.
