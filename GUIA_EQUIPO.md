@@ -63,7 +63,7 @@ Para comprobar en qué rama estás: `git branch` (la tuya aparece con `*`).
    - El script **sí** lleva «SCR» → `SCR-USR-CRE-001.md`
 4. `2.7 Revisión`, `03_Ejecucion` y `04_Evaluacion` se dejan con la plantilla. En ejecución todo dice **«No ejecutado»**.
 
-**Códigos de módulo** (igual que el ejemplo de HU-001): `USR` = Usuarios (HU-010 a 013) · `PRE` = Préstamos (HU-022, 024).
+**Tu código `MOD-FUN` ya está acordado** en [Matriz_asignacion_HU.md](00_Organizacion/Matriz_asignacion_HU.md#acuerdo-de-códigos-de-módulo-y-función-mod-fun): HU-011 `USR-CRE` · HU-012 `USR-ACT` · HU-013 `USR-ELI` · HU-022 `PRE-HUS` · HU-024 `PRE-MIS` · HU-010 `USR-CONS`. Cópialo en la sección 4 de tu `00_Nomenclatura.md`.
 
 ## Paso 5 · Agregar tu parte a los archivos del Sprint
 
