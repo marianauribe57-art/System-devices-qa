@@ -41,7 +41,15 @@
 
 | ID | Pregunta para el Product Owner | Por qué importa (origen) | Interpretación provisional | Respuesta del PO |
 |---|---|---|---|---|
-| PA-01 | | | | |
+| PA-01 | ¿Qué **identificador** recibe el servicio para eliminar (código interno, correo u otro)? | Precondición 34 y flujo 1 no dicen cuál | Se usa el identificador con el que el servicio devuelve al usuario en la consulta (RF-010). | ___ |
+| PA-02 | ¿Cuál es el **texto o la forma** de la explicación del rechazo por préstamos? ¿Distingue préstamos en curso de historial devuelto? | CA-HU-013-02 dice «se explica la restricción» sin el texto · RF-028 | No se inventa el texto: se verifica que exista una explicación del rechazo, distinta de la de usuario inexistente. | ___ |
+| PA-03 | ¿Cómo informa el servicio que el **usuario no existe**? | CA-HU-013-04 dice «se informa la situación» | No se inventan códigos ni mensajes: se verifica que se informe y que nada cambie. | ___ |
+| PA-04 | ¿El servicio de eliminación exige **sesión o credencial** de algún rol? | La ficha no declara RNF-002; RNF-002 dice que no se agregan restricciones de rol no definidas | Se usa el acceso al servicio que defina el ambiente; no se diseñan casos de permisos. | ___ |
+| PA-05 | ¿Qué pasa con un **identificador vacío o con formato no válido**? | Precondición 34 · CA-HU-013-04 | Se espera que se informe la situación y que no se elimine ni modifique ningún usuario. | ___ |
+| PA-06 | ¿Qué **consultas posteriores** deben dejar de mostrar la cuenta eliminada? | CA-HU-013-01 dice «consultas posteriores» sin nombrarlas | Se verifica con el listado de usuarios (RF-010) y con una nueva solicitud de eliminación. | ___ |
+| PA-07 | ¿Existen **otros estados de préstamo** además de activo, vencido y devuelto? | Regla 19: «cualquier préstamo» | Cualquier préstamo impide eliminar; se prueban los tres estados que nombra la ficha. | ___ |
+| PA-08 | ¿Cómo se **reinicia el servicio** en el ambiente de pruebas y quién lo hace? | RNF-003 pide verificar después del reinicio | Lo hace el responsable del ambiente; los casos 010 y 011 esperan esa ventana. | ___ |
+| PA-09 | ¿Dónde se consulta el **registro de operaciones** y qué dato identifica la operación en la respuesta? | RNF-008 / CC-014–015 | Se verifica un identificador de la operación en la respuesta y un registro con acción, resultado y duración. | ___ |
 
 ## HU-022 Consultar el historial de un usuario · Responsable: Diego Andrés Rojas Quintero
 
