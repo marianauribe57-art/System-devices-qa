@@ -1,2 +1,4 @@
-id_dato,caso,campo_1,campo_2,campo_3,campo_4,particion,resultado_esperado
-D-001,MOD-FUN-001,,,,,,
+﻿ID_Caso,Escenario,ID_Dato,Descripcion,Estado_Ejecucion
+PRE-MIS-001,ESC-PRE-MIS-001,D-001A,"Consultar Mis prestamos de usuario autenticado con registros propios",No ejecutado
+PRE-MIS-002,ESC-PRE-MIS-002,D-002A,"Consultar Mis prestamos de usuario autenticado sin registros",No ejecutado
+PRE-MIS-003,ESC-PRE-MIS-003,D-003A,"Intentar acceder a Mis prestamos sin sesion autenticada",No ejecutado
