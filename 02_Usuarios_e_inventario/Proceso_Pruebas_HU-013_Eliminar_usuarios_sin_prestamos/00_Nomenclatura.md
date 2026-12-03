@@ -37,14 +37,22 @@ Cada código identifica un solo artefacto y permite seguir la cadena **historia 
 | C | Corrida de ejecución | `C-NNN` | Cada ejecución o reprueba es una corrida nueva |
 | INC | Incidencia | `INC-MOD-FUN-NNN` | Consecutivo propio |
 
-## 4. Códigos de esta historia (completar)
+## 4. Códigos de esta historia
 
 | Elemento | Valor |
 |---|---|
-| Módulo (`MOD`) | ___ — [nombre del módulo] |
-| Funcionalidad (`FUN`) | ___ — [verbo principal de la historia] |
-| Prefijo resultante | `___-___` |
-| ¿Se verificó que la combinación no existe? | ☐ Sí |
+| Módulo (`MOD`) | `USR` — Usuarios (HU-010 a HU-013), según el acuerdo del grupo en [Matriz_asignacion_HU.md](../../00_Organizacion/Matriz_asignacion_HU.md) |
+| Funcionalidad (`FUN`) | `ELI` — Eliminar (usuarios sin préstamos) |
+| Prefijo resultante | `USR-ELI` |
+| ¿Se verificó que la combinación no existe? | ☑ Sí. Las otras HU del módulo usan otra funcionalidad (consultar, crear, actualizar) |
+
+| Artefacto | Ejemplo en HU-013 |
+|---|---|
+| Escenario | `ESC-USR-ELI-001` |
+| Caso (sin «CP») | `USR-ELI-001` |
+| Script (con «SCR») | `SCR-USR-ELI-001` |
+| Dato | `D-001`, `D-009A`, `D-009B` |
+| Pregunta al PO | `PA-01` … `PA-09` |
 
 ## 5. Estados
 

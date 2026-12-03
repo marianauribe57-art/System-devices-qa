@@ -1,30 +1,23 @@
-# Plantilla del proceso de pruebas · HU-013 Eliminar usuarios sin préstamos
+# Proceso de pruebas · HU-013 Eliminar usuarios sin préstamos
 
-**Empieza aquí:** [Flujo metodológico](00_Flujo_metodologico.md) · [Nomenclatura](00_Nomenclatura.md)
-
-> **Cómo usar esta plantilla:** copia la carpeta completa, renómbrala con el código y nombre de tu historia (p. ej., `Proceso_Pruebas_HU-014_Registrar_dispositivo`) y reemplaza los marcadores:
-> - `HU-013`, `RF-013`, `CA-HU-013-NN` → códigos oficiales de la historia.
-> - `MOD-FUN` → código de módulo y funcionalidad (ver [Nomenclatura](00_Nomenclatura.md)).
-> - `[texto entre corchetes]` → contenido que debes redactar.
-> - `___` → dato corto por completar.
-> Borra estas notas de ayuda (bloques `>`) cuando termines.
+**Empieza aquí:** [Flujo metodológico](00_Flujo_metodologico.md) · [Nomenclatura](00_Nomenclatura.md) · [Índice de casos](02_Implementacion/2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Matriz de trazabilidad](02_Implementacion/2.2_Matriz_de_trazabilidad.md)
 
 | Control del banco | Valor |
 |---|---|
-| Proyecto | ___ |
+| Proyecto | Device Systems · Grupo 3 · Sprint 1 |
 | Historia | HU-013 Eliminar usuarios sin préstamos · RF-013 |
-| Versión del banco | ___ |
-| Versión del producto | ___ |
-| Responsable de elaboración | ___ |
-| Responsable de revisión | ___ |
-| Última actualización | __/__/____ |
-| Estado del artefacto | Borrador / Revisado / Aprobado / Obsoleto |
-| Estado de ejecución | No ejecutado / En ejecución / Ejecutado |
+| Versión del banco | 1.0 (diseño) |
+| Versión del producto | Por confirmar (no hay ambiente de ejecución en esta evidencia) |
+| Responsable de elaboración | Ismael Mira Correa (`ismaelmira-dev`) · rama `qa/hu-013` · [issue #4](https://github.com/marianauribe57-art/System-devices-qa/issues/4) |
+| Responsable de revisión | Designado por el Grupo 2 · pendiente |
+| Última actualización | 02/12/2026 |
+| Estado del artefacto | Borrador (para revisión por pares) |
+| Estado de ejecución | No ejecutado |
 
 ## Organización del directorio
 
 ```text
-Proceso_Pruebas_HU-013/
+Proceso_Pruebas_HU-013_Eliminar_usuarios_sin_prestamos/
 ├── README.md
 ├── 00_Flujo_metodologico.md
 ├── 00_Nomenclatura.md
@@ -37,8 +30,8 @@ Proceso_Pruebas_HU-013/
 │   ├── 2.1_Plan_de_pruebas.md
 │   ├── 2.2_Matriz_de_trazabilidad.md
 │   ├── 2.3_Datos_de_prueba.md  (+ .csv)
-│   ├── 2.4_Casos_de_prueba/      00_Indice_de_casos.md · _Plantilla_Caso.md
-│   ├── 2.5_Scripts_de_prueba/    _Plantilla_Script.md
+│   ├── 2.4_Casos_de_prueba/      00_Indice_de_casos.md · USR-ELI-001 … 014
+│   ├── 2.5_Scripts_de_prueba/    SCR-USR-ELI-001 … 014
 │   ├── 2.6_Ambiente_de_pruebas.md
 │   └── 2.7_Revision_por_pares.md
 ├── 03_Ejecucion/
@@ -54,11 +47,11 @@ Proceso_Pruebas_HU-013/
 
 | Artefacto | Formato | Ejemplo con tu historia |
 |---|---|---|
-| Escenario | `ESC-MOD-FUN-NNN` | ___ |
-| Caso | `MOD-FUN-NNN` | ___ |
-| Script | `SCR-MOD-FUN-NNN` | ___ |
-| Dato | `D-NNN[A-D]` | ___ |
-| Incidencia | `INC-MOD-FUN-NNN` | ___ |
+| Escenario | `ESC-MOD-FUN-NNN` | `ESC-USR-ELI-001` |
+| Caso | `MOD-FUN-NNN` | `USR-ELI-001` |
+| Script | `SCR-MOD-FUN-NNN` | `SCR-USR-ELI-001` |
+| Dato | `D-NNN[A-D]` | `D-009A` |
+| Incidencia | `INC-MOD-FUN-NNN` | `INC-USR-ELI-001` (solo si una corrida real falla) |
 
 ## Estado de los artefactos
 
