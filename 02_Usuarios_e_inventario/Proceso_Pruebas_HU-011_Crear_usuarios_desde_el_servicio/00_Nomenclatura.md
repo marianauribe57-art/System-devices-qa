@@ -41,10 +41,10 @@ Cada código identifica un solo artefacto y permite seguir la cadena **historia 
 
 | Elemento | Valor |
 |---|---|
-| Módulo (`MOD`) | ___ — [nombre del módulo] |
-| Funcionalidad (`FUN`) | ___ — [verbo principal de la historia] |
-| Prefijo resultante | `___-___` |
-| ¿Se verificó que la combinación no existe? | ☐ Sí |
+| Módulo (`MOD`) | USR — Usuarios |
+| Funcionalidad (`FUN`) | CRE — Crear |
+| Prefijo resultante | `USR-CRE` |
+| ¿Se verificó que la combinación no existe? | Pendiente de confirmar |
 
 ## 5. Estados
 

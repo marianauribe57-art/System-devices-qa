@@ -1,2 +1,4 @@
 id_dato,caso,campo_1,campo_2,campo_3,campo_4,particion,resultado_esperado
-D-001,MOD-FUN-001,,,,,,
+D-001,USR-CRE-001,qa.hu011.nuevo@example.test,Usuario QA,Prueba,otros_campos_segun_contrato,Valido_ ilustrativo,Servicio acepta y crea usuario
+D-002,USR-CRE-002,email_ausente,Usuario QA,Prueba,otros_campos_segun_contrato,Invalido_obligatorio_ausente,Servicio rechaza y no persiste
+D-003,USR-CRE-003,qa.hu011.dup@example.test,Duplicado QA,Prueba,otros_campos_segun_contrato,Invalido_identificador_duplicado,Servicio rechaza y conserva un registro

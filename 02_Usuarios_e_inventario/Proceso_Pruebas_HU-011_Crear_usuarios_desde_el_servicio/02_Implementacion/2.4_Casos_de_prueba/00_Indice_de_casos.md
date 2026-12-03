@@ -1,16 +1,14 @@
 # Índice de casos y scripts · HU-011
 
-[Volver al flujo](../../00_Flujo_metodologico.md) · [Matriz de trazabilidad](../2.2_Matriz_de_trazabilidad.md) · [Plantilla de caso](_Plantilla_Caso.md) · [Plantilla de script](../2.5_Scripts_de_prueba/_Plantilla_Script.md)
+[Flujo](../../00_Flujo_metodologico.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md) · [Plantilla de caso](_Plantilla_Caso.md) · [Plantilla de script](../2.5_Scripts_de_prueba/_Plantilla_Script.md)
 
-El **caso** define *qué* se comprueba; el **script** define *cómo*. Cada caso tiene un solo script con el mismo consecutivo.
-
-> Para crear un caso: copia `_Plantilla_Caso.md` como `MOD-FUN-NNN.md`; para su script, copia `_Plantilla_Script.md` como `SCR-MOD-FUN-NNN.md`.
+Cada caso tiene un script asociado con el mismo consecutivo. Los tres casos son provisionales hasta que el PO confirme los criterios y el contrato.
 
 | Orden | Caso | Nombre | Escenario | Prioridad | Script |
 |---:|---|---|---|---|---|
-| | MOD-FUN-001 | | | | SCR-MOD-FUN-001 |
-| | MOD-FUN-002 | | | | SCR-MOD-FUN-002 |
-| | MOD-FUN-003 | | | | SCR-MOD-FUN-003 |
-| | | | | | |
+| 1 | USR-CRE-001 | Crear usuario con datos válidos | ESC-USR-CRE-001 | Alta* | SCR-USR-CRE-001 |
+| 2 | USR-CRE-002 | Rechazar creación sin campo obligatorio | ESC-USR-CRE-002 | Alta* | SCR-USR-CRE-002 |
+| 3 | USR-CRE-003 | Rechazar identificador duplicado | ESC-USR-CRE-003 | Alta* | SCR-USR-CRE-003 |
 
-Total: **___ casos** y **___ scripts**.
+Total: **3 casos** y **3 scripts**.  
+*Prioridad propuesta, pendiente de confirmación.
