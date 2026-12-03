@@ -1,2 +1,4 @@
-id_dato,caso,campo_1,campo_2,campo_3,campo_4,particion,resultado_esperado
-D-001,MOD-FUN-001,,,,,,
+﻿ID_Caso,Escenario,ID_Dato,Descripcion,Estado_Ejecucion
+PRE-HUS-001,ESC-PRE-HUS-001,D-001A,"Consultar historial de usuario con registros de prueba",No ejecutado
+PRE-HUS-002,ESC-PRE-HUS-002,D-002A,"Consultar historial de usuario sin registros de prueba",No ejecutado
+PRE-HUS-003,ESC-PRE-HUS-003,D-003A,"Consultar historial con identificador inexistente o invalido",No ejecutado
