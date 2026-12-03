@@ -1,2 +1,29 @@
-id_dato,caso,campo_1,campo_2,campo_3,campo_4,particion,resultado_esperado
-D-001,MOD-FUN-001,,,,,,
+id_dato,caso,cuenta,tipo,nombre,correo,contrasena,rol,particion,resultado_esperado
+D-001,USR-ACT-001,BA-001,Completa,"Alba Lucia Torres",alba.lucia@example.com,Nueva2026Clave,soporte,"Válido: datos de reemplazo","Aceptado; la consulta refleja los datos"
+D-002A,USR-ACT-002,BA-002A,Parcial,"Bruno Andres Castillo","(no se envía)","(no se envía)","(no se envía)","Válido: solo el nombre","Aceptado; correo y rol conservados"
+D-002B,USR-ACT-002,BA-002B,Parcial,"(no se envía)",carmen.duarte.nuevo@example.com,"(no se envía)",administrador,"Válido: correo y rol","Aceptado; nombre conservado"
+D-002C,USR-ACT-002,BA-002C,Parcial,"(no se envía)","(no se envía)",Otra2026Clave,"(no se envía)","Válido: solo la contraseña","Aceptado; nombre, correo y rol conservados"
+D-003A,USR-ACT-003,BA-003,Parcial,Eva,"(no se envía)","(no se envía)","(no se envía)","Límite: nombre de 3 caracteres",Aceptado
+D-003B,USR-ACT-003,BA-003,Parcial,"Maria Fernanda Alejandra Gutierrez Montoya Salazar","(no se envía)","(no se envía)","(no se envía)","Límite: nombre de 50 caracteres (E-01)",Aceptado
+D-004A,USR-ACT-004,BA-004,Parcial,"(no se envía)","(no se envía)",Segura1A,"(no se envía)","Límite: contraseña de 8 caracteres",Aceptado
+D-004B,USR-ACT-004,BA-004,Parcial,"(no se envía)","(no se envía)",Aa1xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx,"(no se envía)","Límite: contraseña de 72 caracteres (E-02)",Aceptado
+D-005,USR-ACT-005,BA-005B,Parcial,"(no se envía)",gloria.ibarra@example.com,"(no se envía)","(no se envía)","Inválido: correo de otra cuenta","Rechazado; ambas cuentas sin cambios"
+D-006,USR-ACT-006,BA-006,Parcial,"(no se envía)","(no se envía)","(no se envía)","(no se envía)","Inválido: actualización parcial vacía","Rechazado; se informa la ausencia de cambios"
+D-007A,USR-ACT-007,(inexistente),Completa,"Usuario Fantasma",fantasma@example.com,Clave2026Segura,usuario,"Inválido: identificador no registrado","Rechazado; se informa que el usuario no existe"
+D-007B,USR-ACT-007,(inexistente),Parcial,"Usuario Fantasma","(no se envía)","(no se envía)","(no se envía)","Inválido: identificador no registrado","Rechazado; se informa que el usuario no existe"
+D-008A,USR-ACT-008,BA-008,Parcial,Al,"(no se envía)","(no se envía)","(no se envía)","Inválido: nombre de 2 caracteres","Rechazado; se informa la validación"
+D-008B,USR-ACT-008,BA-008,Parcial,"Maria Fernanda Alejandra Gutierrez Montoya Salazara","(no se envía)","(no se envía)","(no se envía)","Inválido: nombre de 51 caracteres (E-04)","Rechazado; se informa la validación"
+D-009A,USR-ACT-009,BA-009,Parcial,"(no se envía)",karen.nunez.example.com,"(no se envía)","(no se envía)","Inválido: correo sin @","Rechazado; se informa la validación"
+D-009B,USR-ACT-009,BA-009,Parcial,"(no se envía)",karen.nunez@,"(no se envía)","(no se envía)","Inválido: correo sin dominio","Rechazado; se informa la validación"
+D-010,USR-ACT-010,BA-010,Parcial,"(no se envía)","(no se envía)","(no se envía)",invitado,"Inválido: rol fuera de la lista","Rechazado; se informa la validación"
+D-011A,USR-ACT-011,BA-011,Parcial,"(no se envía)","(no se envía)",Clave1A,"(no se envía)","Inválido: contraseña de 7 caracteres","Rechazado; se informa la validación"
+D-011B,USR-ACT-011,BA-011,Parcial,"(no se envía)","(no se envía)",Aa1xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx,"(no se envía)","Inválido: contraseña de 73 caracteres (E-03)","Rechazado; se informa la validación"
+D-012A,USR-ACT-012,BA-012,Parcial,"(no se envía)","(no se envía)",clave2026segura,"(no se envía)","Inválido: contraseña sin mayúscula","Rechazado; se informa la validación"
+D-012B,USR-ACT-012,BA-012,Parcial,"(no se envía)","(no se envía)",CLAVE2026SEGURA,"(no se envía)","Inválido: contraseña sin minúscula","Rechazado; se informa la validación"
+D-012C,USR-ACT-012,BA-012,Parcial,"(no se envía)","(no se envía)",ClaveSeguraAbc,"(no se envía)","Inválido: contraseña sin número","Rechazado; se informa la validación"
+D-013A,USR-ACT-013,BA-013,Parcial,"(no se envía)","(no se envía)","Clave 2026 Segura","(no se envía)","Inválido: contraseña con espacios","Rechazado; se informa la validación"
+D-013B,USR-ACT-013,BA-013,Parcial,"(no se envía)","(no se envía)",Valeria2026Ok,"(no se envía)","Inválido: contraseña con el nombre","Rechazado; se informa la validación"
+D-014,USR-ACT-014,BA-014,Parcial,"(no se envía)","(no se envía)",Clave2026Nueva,"(no se envía)","Válido (confidencialidad)","Aceptado; contraseña no legible"
+D-015A,USR-ACT-015,BA-015A,Parcial,"Paula Andrea Sierra","(no se envía)","(no se envía)","(no se envía)","Válido: solo el nombre",Aceptado
+D-015B,USR-ACT-015,BA-015A,Parcial,"(no se envía)",ramiro.toro@example.com,"(no se envía)","(no se envía)","Inválido: correo de otra cuenta","Rechazado; ambas cuentas sin cambios"
+D-016,USR-ACT-016,BA-016,Parcial,"Sandra Milena Uribe","(no se envía)","(no se envía)","(no se envía)","Válido (trazabilidad)","Aceptado; atención identificable"
