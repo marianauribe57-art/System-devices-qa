@@ -1,65 +1,56 @@
-# Plantilla del proceso de pruebas · HU-011 Crear usuarios desde el servicio
+# Proceso de pruebas · HU-011 Crear usuarios desde el servicio
 
-**Empieza aquí:** [Flujo metodológico](00_Flujo_metodologico.md) · [Nomenclatura](00_Nomenclatura.md)
+**Versión del banco:** 0.2 preliminar · **Actualización:** 03/12/2026  
+**Elaborado por:** Davier Andrés Quinto Bejarano (según el README de origen)  
+**Estado del artefacto:** Borrador · **Estado de ejecución:** No ejecutado
 
-> **Cómo usar esta plantilla:** copia la carpeta completa, renómbrala con el código y nombre de tu historia (p. ej., `Proceso_Pruebas_HU-014_Registrar_dispositivo`) y reemplaza los marcadores:
-> - `HU-011`, `RF-011`, `CA-HU-011-NN` → códigos oficiales de la historia.
-> - `MOD-FUN` → código de módulo y funcionalidad (ver [Nomenclatura](00_Nomenclatura.md)).
-> - `[texto entre corchetes]` → contenido que debes redactar.
-> - `___` → dato corto por completar.
-> Borra estas notas de ayuda (bloques `>`) cuando termines.
+## Objetivo
 
-| Control del banco | Valor |
+Organizar el diseño y la trazabilidad de pruebas para HU-011. Este paquete parte del ZIP de avance recibido y agrega tres casos con sus scripts, datos ficticios y matriz relacionada.
+
+## Advertencia sobre la fuente
+
+El ZIP original no contiene el texto completo de la historia, criterios oficiales, contrato del servicio, endpoint, códigos HTTP ni RNF. Por eso, CA-HU-011-01 a 03, el uso de `email` y las reglas de obligatoriedad/unicidad se documentan como **propuestas provisionales**. Deben confirmarse con el Product Owner y ajustarse al contrato real antes de aprobar el banco.
+
+## Estado de completitud
+
+| Elemento | Estado |
 |---|---|
-| Proyecto | ___ |
-| Historia | HU-011 Crear usuarios desde el servicio · RF-011 |
-| Versión del banco | ___ |
-| Versión del producto | ___ |
-| Responsable de elaboración | ___ |
-| Responsable de revisión | ___ |
-| Última actualización | __/__/____ |
-| Estado del artefacto | Borrador / Revisado / Aprobado / Obsoleto |
-| Estado de ejecución | No ejecutado / En ejecución / Ejecutado |
+| Preparación (1.1 a 1.4) | Diligenciada de forma preliminar; PA-01 a PA-05 pendientes |
+| Plan de pruebas (2.1) | Diligenciado preliminarmente |
+| Matriz de trazabilidad (2.2) | 3 casos enlazados con 3 scripts; criterios provisionales |
+| Datos (2.3) | 3 conjuntos ficticios ilustrativos en MD y CSV |
+| Casos (2.4) | 3 casos creados |
+| Scripts (2.5) | 3 scripts creados |
+| Ambiente (2.6) | Requisitos documentados; ambiente no verificado |
+| Revisión por pares (2.7) | Pendiente, no aprobada |
+| Ejecución (3) | No ejecutado; no hay evidencias ni resultados reales |
+| Evaluación (4) | Plantillas conservadas; informe indica 0 ejecutados y 3 no ejecutados |
 
-## Organización del directorio
+## Organización
 
-```text
-Proceso_Pruebas_HU-011/
-├── README.md
-├── 00_Flujo_metodologico.md
-├── 00_Nomenclatura.md
-├── 01_Preparacion/
-│   ├── 1.1_Analisis_de_la_HU.md
-│   ├── 1.2_Criterios_de_aceptacion.md
-│   ├── 1.3_Tipos_y_tecnicas_de_prueba.md
-│   └── 1.4_Escenarios_de_prueba.md
-├── 02_Implementacion/
-│   ├── 2.1_Plan_de_pruebas.md
-│   ├── 2.2_Matriz_de_trazabilidad.md
-│   ├── 2.3_Datos_de_prueba.md  (+ .csv)
-│   ├── 2.4_Casos_de_prueba/      00_Indice_de_casos.md · _Plantilla_Caso.md
-│   ├── 2.5_Scripts_de_prueba/    _Plantilla_Script.md
-│   ├── 2.6_Ambiente_de_pruebas.md
-│   └── 2.7_Revision_por_pares.md
-├── 03_Ejecucion/
-│   ├── 3.1_Preparacion_de_la_ejecucion.md
-│   └── 3.2_Registro_de_ejecucion.md
-└── 04_Evaluacion/
-    ├── 4.1_Gestion_de_incidencias.md
-    ├── 4.2_Informe_de_resultados.md
-    └── 4.3_Plan_de_mejora_continua.md
-```
+- `01_Preparacion/`: análisis, criterios, técnicas y escenarios.
+- `02_Implementacion/`: plan, matriz, datos, casos, scripts, ambiente y revisión.
+- `03_Ejecucion/`: preparación y registro; todos los casos siguen No ejecutado.
+- `04_Evaluacion/`: gestión de incidencias, informe y mejora continua.
+- `Sprint_1/`: estimación QA y sección propuesta para incorporar al acta de refinamiento.
 
-## Convención de identificadores
+## Identificadores
 
-| Artefacto | Formato | Ejemplo con tu historia |
+| Artefacto | Formato | Ejemplo |
 |---|---|---|
-| Escenario | `ESC-MOD-FUN-NNN` | ___ |
-| Caso | `MOD-FUN-NNN` | ___ |
-| Script | `SCR-MOD-FUN-NNN` | ___ |
-| Dato | `D-NNN[A-D]` | ___ |
-| Incidencia | `INC-MOD-FUN-NNN` | ___ |
+| Escenario | `ESC-USR-CRE-NNN` | ESC-USR-CRE-001 |
+| Caso | `USR-CRE-NNN` | USR-CRE-001 |
+| Script | `SCR-USR-CRE-NNN` | SCR-USR-CRE-001 |
+| Dato | `D-NNN` | D-001 |
+| Pregunta abierta | `PA-NN` | PA-01 |
 
-## Estado de los artefactos
+## Antes de aprobar o ejecutar
 
-Borrador → Revisado (tras 2.7) → Aprobado (aceptado por el PO) → Obsoleto (si la historia cambia).
+1. Obtener la HU oficial y el contrato del servicio.
+2. Resolver PA-01 a PA-05 y ratificar/reemplazar los criterios propuestos.
+3. Ajustar campos, datos, endpoint y respuestas esperadas.
+4. Completar y cerrar la revisión por pares.
+5. Verificar ambiente aislado y accesos; solo entonces ejecutar y registrar evidencias reales.
+
+[Flujo metodológico](00_Flujo_metodologico.md) · [Nomenclatura](00_Nomenclatura.md) · [Índice de casos](02_Implementacion/2.4_Casos_de_prueba/00_Indice_de_casos.md)

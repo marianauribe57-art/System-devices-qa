@@ -9,11 +9,11 @@ El proceso se organiza en **cuatro fases**. Cada fase recibe insumos, realiza ac
 ```text
 HU-011 / RF-011
    ↓  ___ criterios de aceptación (Dado–Cuando–Entonces) + ___ condiciones de calidad
-Escenarios ESC-MOD-FUN-001 … NNN  (básico, alternos, excepciones, calidad)
+Escenarios ESC-USR-CRE-001 … NNN  (básico, alternos, excepciones, calidad)
    ↓
-Casos MOD-FUN-001 … NNN  → qué se comprueba
+Casos USR-CRE-001 … NNN  → qué se comprueba
    ↓
-Scripts SCR-MOD-FUN-001 … NNN  → cómo se comprueba
+Scripts SCR-USR-CRE-001 … NNN  → cómo se comprueba
    ↓
 Ejecución → resultado real → incidencia → reprueba → informe → mejora
 ```
@@ -31,18 +31,18 @@ Ejecución → resultado real → incidencia → reprueba → informe → mejora
 
 | Paso | Pregunta de control | ¿Cumple? | Acción si no cumple |
 |---|---|:-:|---|
-| Preparación → Implementación | ¿Cada criterio tiene condiciones observables y las dudas están resueltas o registradas? | ☐ | ___ |
-| Implementación → Ejecución | ¿Cada escenario tiene caso, script y datos, y la revisión por pares está cerrada? | ☐ | ___ |
-| Ejecución → Evaluación | ¿Todos los casos tienen un estado (Pasó, Falló, Bloqueado, No ejecutado)? | ☐ | ___ |
-| Evaluación → Cierre | ¿Las incidencias que impiden cumplir un criterio están verificadas y cerradas? | ☐ | ___ |
+| Preparación → Implementación | ¿Cada criterio tiene condiciones observables y las dudas están resueltas o registradas? | ☐ | Registrar la duda como pregunta abierta (PA-NN) para el PO y completar las condiciones faltantes |
+| Implementación → Ejecución | ¿Cada escenario tiene caso, script y datos, y la revisión por pares está cerrada? | ☐ | Crear el caso, el script o los datos que falten y cerrar la revisión por pares |
+| Ejecución → Evaluación | ¿Todos los casos tienen un estado (Pasó, Falló, Bloqueado, No ejecutado)? | ☐ | Ejecutar o marcar «Bloqueado» los casos sin estado, con su motivo |
+| Evaluación → Cierre | ¿Las incidencias que impiden cumplir un criterio están verificadas y cerradas? | ☐ | Reprobar la incidencia o seguir su gestión hasta cerrarla |
 
 ## Ubicación del flujo dentro de Scrum
 
 | Evento o artefacto Scrum | Fase de pruebas | Qué se hace con HU-011 |
 |---|---|---|
-| Refinamiento del Product Backlog | 1. Preparación | [completar] |
-| Sprint Planning | 2. Implementación (plan) | [completar] |
-| Durante el Sprint (Daily Scrum) | 2 y 3 | [completar] |
-| Definición de Terminado | Criterios de salida | [completar] |
-| Sprint Review | 4. Evaluación (informe) | [completar] |
-| Sprint Retrospective | 4. Evaluación (mejora) | [completar] |
+| Refinamiento del Product Backlog | 1. Preparación | Analizar la HU, descomponer sus criterios y registrar las dudas como preguntas abiertas (PA-NN) para el PO en el Acta de refinamiento |
+| Sprint Planning | 2. Implementación (plan) | Redactar el plan de pruebas (2.1) y estimar las horas de QA |
+| Durante el Sprint (Daily Scrum) | 2 y 3 | Construir matriz, datos, casos y scripts, y pasar la revisión por pares; la ejecución queda como «No ejecutado» |
+| Definición de Terminado | Criterios de salida | Todos los casos con estado y las incidencias que impiden cumplir un criterio verificadas y cerradas |
+| Sprint Review | 4. Evaluación (informe) | Presentar el informe de resultados (4.2) |
+| Sprint Retrospective | 4. Evaluación (mejora) | Registrar las mejoras en el plan de mejora continua (4.3) |

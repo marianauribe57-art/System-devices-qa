@@ -1,14 +1,14 @@
-# SCR-MOD-FUN-NNN · [Nombre del caso]
+# SCR-USR-CRE-NNN · [Nombre del caso]
 
-[Índice de casos](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso asociado](../2.4_Casos_de_prueba/MOD-FUN-NNN.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md)
+[Índice de casos](../2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Caso asociado](../2.4_Casos_de_prueba/USR-CRE-NNN.md) · [Matriz](../2.2_Matriz_de_trazabilidad.md)
 
 **Estado del artefacto:** Borrador
 
 | Elemento | Contenido |
 |---|---|
-| Nombre | SCR-MOD-FUN-NNN |
+| Nombre | SCR-USR-CRE-NNN |
 | Descripción | Pasos y puntos de verificación para comprobar: [descripción del caso]. |
-| Caso asociado | MOD-FUN-NNN · CA-HU-011-__ |
+| Caso asociado | USR-CRE-NNN · CA-HU-011-__ |
 | Antes de empezar | Confirmar precondiciones y datos del caso. |
 
 > Un paso = una acción. Cada verificación tiene un resultado esperado observable.
