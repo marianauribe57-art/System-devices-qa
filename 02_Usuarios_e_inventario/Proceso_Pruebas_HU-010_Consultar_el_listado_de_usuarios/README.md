@@ -1,30 +1,23 @@
-# Plantilla del proceso de pruebas · HU-010 Consultar el listado de usuarios
+# Proceso de pruebas · HU-010 Consultar el listado de usuarios
 
-**Empieza aquí:** [Flujo metodológico](00_Flujo_metodologico.md) · [Nomenclatura](00_Nomenclatura.md)
-
-> **Cómo usar esta plantilla:** copia la carpeta completa, renómbrala con el código y nombre de tu historia (p. ej., `Proceso_Pruebas_HU-014_Registrar_dispositivo`) y reemplaza los marcadores:
-> - `HU-010`, `RF-010`, `CA-HU-010-NN` → códigos oficiales de la historia.
-> - `MOD-FUN` → código de módulo y funcionalidad (ver [Nomenclatura](00_Nomenclatura.md)).
-> - `[texto entre corchetes]` → contenido que debes redactar.
-> - `___` → dato corto por completar.
-> Borra estas notas de ayuda (bloques `>`) cuando termines.
+**Empieza aquí:** [Flujo metodológico](00_Flujo_metodologico.md) · [Nomenclatura](00_Nomenclatura.md) · [Índice de casos](02_Implementacion/2.4_Casos_de_prueba/00_Indice_de_casos.md) · [Matriz de trazabilidad](02_Implementacion/2.2_Matriz_de_trazabilidad.md)
 
 | Control del banco | Valor |
 |---|---|
-| Proyecto | ___ |
+| Proyecto | Device Systems · Grupo 3 · Sprint 1 |
 | Historia | HU-010 Consultar el listado de usuarios · RF-010 |
-| Versión del banco | ___ |
-| Versión del producto | ___ |
-| Responsable de elaboración | ___ |
-| Responsable de revisión | ___ |
-| Última actualización | __/__/____ |
-| Estado del artefacto | Borrador / Revisado / Aprobado / Obsoleto |
-| Estado de ejecución | No ejecutado / En ejecución / Ejecutado |
+| Versión del banco | 1.0 (diseño) |
+| Versión del producto | Por confirmar (no hay ambiente de ejecución en esta evidencia) |
+| Responsable de elaboración | Mariana Uribe Muñoz (`marianauribe57-art`) · rama `qa/hu-010` · [issue #1](https://github.com/marianauribe57-art/System-devices-qa/issues/1) |
+| Responsable de revisión | Designado por el Grupo 2 · pendiente |
+| Última actualización | 28/11/2026 |
+| Estado del artefacto | Borrador (para revisión por pares) |
+| Estado de ejecución | No ejecutado |
 
 ## Organización del directorio
 
 ```text
-Proceso_Pruebas_HU-010/
+Proceso_Pruebas_HU-010_Consultar_el_listado_de_usuarios/
 ├── README.md
 ├── 00_Flujo_metodologico.md
 ├── 00_Nomenclatura.md
@@ -37,8 +30,8 @@ Proceso_Pruebas_HU-010/
 │   ├── 2.1_Plan_de_pruebas.md
 │   ├── 2.2_Matriz_de_trazabilidad.md
 │   ├── 2.3_Datos_de_prueba.md  (+ .csv)
-│   ├── 2.4_Casos_de_prueba/      00_Indice_de_casos.md · _Plantilla_Caso.md
-│   ├── 2.5_Scripts_de_prueba/    _Plantilla_Script.md
+│   ├── 2.4_Casos_de_prueba/      00_Indice_de_casos.md · USR-CONS-001 … 020
+│   ├── 2.5_Scripts_de_prueba/    SCR-USR-CONS-001 … 020
 │   ├── 2.6_Ambiente_de_pruebas.md
 │   └── 2.7_Revision_por_pares.md
 ├── 03_Ejecucion/
@@ -54,11 +47,11 @@ Proceso_Pruebas_HU-010/
 
 | Artefacto | Formato | Ejemplo con tu historia |
 |---|---|---|
-| Escenario | `ESC-MOD-FUN-NNN` | ___ |
-| Caso | `MOD-FUN-NNN` | ___ |
-| Script | `SCR-MOD-FUN-NNN` | ___ |
-| Dato | `D-NNN[A-D]` | ___ |
-| Incidencia | `INC-MOD-FUN-NNN` | ___ |
+| Escenario | `ESC-MOD-FUN-NNN` | `ESC-USR-CONS-001` |
+| Caso | `MOD-FUN-NNN` | `USR-CONS-001` |
+| Script | `SCR-MOD-FUN-NNN` | `SCR-USR-CONS-001` |
+| Dato | `D-NNN[A-D]` | `D-002A` |
+| Incidencia | `INC-MOD-FUN-NNN` | `INC-USR-CONS-001` (solo si una corrida real falla) |
 
 ## Estado de los artefactos
 
