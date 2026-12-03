@@ -41,9 +41,9 @@ Cada código identifica un solo artefacto y permite seguir la cadena **historia 
 
 | Elemento | Valor |
 |---|---|
-| Módulo (`MOD`) | ___ — [nombre del módulo] |
-| Funcionalidad (`FUN`) | ___ — [verbo principal de la historia] |
-| Prefijo resultante | `___-___` |
+| Módulo (`MOD`) | USR — Usuarios |
+| Funcionalidad (`FUN`) | ACT — Actualizar |
+| Prefijo resultante | `USR-ACT` |
 | ¿Se verificó que la combinación no existe? | ☐ Sí |
 
 ## 5. Estados
@@ -70,4 +70,4 @@ Cada código identifica un solo artefacto y permite seguir la cadena **historia 
 
 ## 8. Reglas de estabilidad
 
-1. No renumerar. 2. No reutilizar códigos retirados (marcar *Obsoleto*). 3. Conservar los códigos oficiales. 4. Relación uno a uno caso–script. 5. Tres dígitos en el consecutivo.
+1. No renumerar. 2. No reutilizar códigos retirados (marcar *Obsoleto*). 3. Conservar los códigos oficiales. 4. Relación uno a uno caso–script. 5. Tres dígitos en el consecutivo.

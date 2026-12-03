@@ -11,15 +11,15 @@
 
 | Control del banco | Valor |
 |---|---|
-| Proyecto | ___ |
+| Proyecto | Device Systems |
 | Historia | HU-012 Actualizar usuarios desde el servicio · RF-012 |
-| Versión del banco | ___ |
-| Versión del producto | ___ |
-| Responsable de elaboración | ___ |
-| Responsable de revisión | ___ |
-| Última actualización | __/__/____ |
-| Estado del artefacto | Borrador / Revisado / Aprobado / Obsoleto |
-| Estado de ejecución | No ejecutado / En ejecución / Ejecutado |
+| Versión del banco | 0.1 |
+| Versión del producto | Por definir (PA-11) |
+| Responsable de elaboración | Davier Andrés Quinto Bejarano |
+| Responsable de revisión | Por designar (Grupo 2) |
+| Última actualización | 03/12/2026 |
+| Estado del artefacto | Borrador |
+| Estado de ejecución | No ejecutado |
 
 ## Organización del directorio
 
@@ -54,12 +54,12 @@ Proceso_Pruebas_HU-012/
 
 | Artefacto | Formato | Ejemplo con tu historia |
 |---|---|---|
-| Escenario | `ESC-MOD-FUN-NNN` | ___ |
-| Caso | `MOD-FUN-NNN` | ___ |
-| Script | `SCR-MOD-FUN-NNN` | ___ |
-| Dato | `D-NNN[A-D]` | ___ |
-| Incidencia | `INC-MOD-FUN-NNN` | ___ |
+| Escenario | `ESC-MOD-FUN-NNN` | ESC-USR-ACT-001 |
+| Caso | `MOD-FUN-NNN` | USR-ACT-001 |
+| Script | `SCR-MOD-FUN-NNN` | SCR-USR-ACT-001 |
+| Dato | `D-NNN[A-D]` | D-001 |
+| Incidencia | `INC-MOD-FUN-NNN` | INC-USR-ACT-001 |
 
 ## Estado de los artefactos
 
-Borrador → Revisado (tras 2.7) → Aprobado (aceptado por el PO) → Obsoleto (si la historia cambia).
+Borrador → Revisado (tras 2.7) → Aprobado (aceptado por el PO) → Obsoleto (si la historia cambia).
