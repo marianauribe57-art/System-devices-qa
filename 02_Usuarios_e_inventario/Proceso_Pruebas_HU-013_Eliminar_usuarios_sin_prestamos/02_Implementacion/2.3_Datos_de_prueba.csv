@@ -1,2 +1,16 @@
-id_dato,caso,campo_1,campo_2,campo_3,campo_4,particion,resultado_esperado
-D-001,MOD-FUN-001,,,,,,
+id_dato,caso,usuario_o_identificador,prestamos,accion,particion,resultado_esperado
+D-001,USR-ELI-001,U-01 Andrea Bonilla,Ninguno,Solicitar la eliminación,0 préstamos,Cuenta eliminada; no aparece en el listado; quedan 8 usuarios y los 9 préstamos sin cambios
+D-002,USR-ELI-002,U-05 Elena Fuentes,P-01 activo (EQ-01),Solicitar la eliminación,1 préstamo activo,"Rechazo con explicación; Elena, P-01 y EQ-01 sin cambios"
+D-003,USR-ELI-003,U-06 Felipe Gómez,P-02 vencido (EQ-02),Solicitar la eliminación,1 préstamo vencido,"Rechazo con explicación; Felipe, P-02 (vencido) y EQ-02 sin cambios"
+D-004,USR-ELI-004,U-07 Gloria Herrera,P-03 devuelto (EQ-03),Solicitar la eliminación,1 préstamo devuelto (límite),Rechazo; Gloria y P-03 se conservan
+D-005,USR-ELI-005,U-08 Hernán Ibarra,"P-04, P-05, P-06 devueltos",Solicitar la eliminación,Todos devueltos,Rechazo; Hernán y sus 3 préstamos devueltos se conservan (no se borran)
+D-006,USR-ELI-006,U-09 Iván Jaramillo,P-07 activo · P-08 vencido · P-09 devuelto,Solicitar la eliminación,En curso y devueltos,Rechazo con explicación; Iván y sus 3 préstamos sin cambios
+D-007,USR-ELI-007,Identificador no asignado a ninguna cuenta (ID-INEXISTENTE),—,Solicitar la eliminación,Nunca existió,Se informa la situación; 9 usuarios y 9 préstamos sin cambios
+D-008,USR-ELI-008,U-02 Bruno Cardona,Ninguno,Eliminar y luego solicitar otra vez la eliminación,Ya eliminado,1.ª solicitud: eliminado · 2.ª: se informa que no existe; los demás usuarios sin cambios
+D-009A,USR-ELI-009,Identificador vacío (ID-VACIO),—,Solicitar la eliminación,Vacío,Se informa la situación; ningún usuario eliminado
+D-009B,USR-ELI-009,Identificador con formato no válido (ID-MAL-FORMADO),—,Solicitar la eliminación,Formato no válido,Se informa la situación; ningún usuario eliminado
+D-010,USR-ELI-010,U-03 Camila Duarte,Ninguno,"Eliminar, reiniciar el servicio y consultar",Eliminado + reinicio,Camila sigue sin aparecer después del reinicio
+D-011,USR-ELI-011,U-06 Felipe Gómez,P-02 vencido (EQ-02),"Intentar eliminar, reiniciar el servicio y consultar",Rechazado + reinicio,"Felipe, P-02 y EQ-02 siguen iguales después del reinicio"
+D-012,USR-ELI-012,U-04 Daniel Estrada,Ninguno,Eliminar y revisar la respuesta y el registro,Eliminación aceptada,"Respuesta con identificador de la operación; registro con acción, resultado y duración"
+D-013,USR-ELI-013,U-05 Elena Fuentes,P-01 activo (EQ-01),Intentar eliminar y revisar la respuesta y el registro,Eliminación rechazada,El aviso de rechazo se relaciona con su registro de operación
+D-014,USR-ELI-014,"Sesiones de U-05 (usuario), U-06 (soporte) y U-07 (administrador)",—,Recorrer la aplicación web con cada rol,3 roles,Ninguna pantalla ofrece eliminar usuarios
