@@ -21,6 +21,8 @@
 | 4 | Paso | Pulsar el botón de consulta. | Se muestra el estado de carga y luego el resultado. |
 | 5 | Verificación | Contar y leer las filas del listado. | Hay exactamente 3 filas: Andrea Bonilla, Bruno Cardona y Hernán Ibarra. |
 | 6 | Verificación | Revisar el rol y el estado de cada fila. | Las 3 filas dicen rol usuario y estado activa; no aparece Camila Duarte ni cuentas de soporte o administrador. |
+| 7 | Paso | Consultar, una por una, las combinaciones de rol y estado de las 8 cuentas de [2.3 Datos](../2.3_Datos_de_prueba.md). | Se muestra el resultado de cada combinación. |
+| 8 | Verificación | Comparar las cuentas mostradas con la tabla de datos base de 2.3. | Aparecen las mismas 8 cuentas, con el mismo nombre, rol, estado y fecha de alta; ninguna se agregó, eliminó ni modificó (OBS-01 de la revisión por pares). |
 
 **Estado final esperado:** Las 8 cuentas siguen igual; la consulta no modificó datos.
 
